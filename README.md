@@ -1,8 +1,4 @@
-<h2 align="left">Hi! I'm PLAWD and I'm a Software Developer, from the Philippines</h2>
-
-###
-
-# Hi, I'm PLAWD — code, karaoke, and calamansi
+# Hi, I'm PLAWD — code
 
 > Software developer • Philippines • Somehow always debugging at 2 AM
 
@@ -48,7 +44,6 @@ I like small, delightful things: tiny utilities that save time, readable code, a
 ## Fun badges
 
 <div align="left">
-  <img src="https://img.shields.io/static/v1?message=Karaoke&logo=microphone&label=&color=F97316&style=for-the-badge" height="35" alt="karaoke badge" />
   <img src="https://img.shields.io/static/v1?message=Coffee&logo=www&label=&color=6B7280&style=for-the-badge" height="35" alt="coffee badge" />
   <img src="https://img.shields.io/static/v1?message=Open+to+Collab&logo=github&label=&color=0EA5E9&style=for-the-badge" height="35" alt="collab badge" />
 </div>
