@@ -9,8 +9,6 @@
 
 ---
 
-<img align="right" height="160" src="https://i.imgflip.com/65efzo.gif" alt="quirky gif" />
-
 ## About me
 
 Hello — I go by PLAWD. I build things on the web, learn new tools by accident, and argue with TypeScript until it agrees with me. I'm based in the Philippines and I write code for a living and for the thrill.
