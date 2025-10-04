@@ -66,5 +66,3 @@ Prefer DMs? Drop a note on LinkedIn or open an issue here — I check both (even
 <img src="https://raw.githubusercontent.com/PLAWD/PLAWD/output/snake.svg" alt="snake animation" />
 
 ---
-
-If you want a different tone (more formal, more chaotic, or themed around your favorite food), tell me — I can reword it and tweak the images. Assumption: I used your handle `PLAWD` for stats images and added playful copy; change any line you'd like.
