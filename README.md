@@ -1,4 +1,4 @@
-# Hi, I'm PLAWD — code
+# Hi, I'm PLAWD
 
 > Software developer • Philippines • Somehow always debugging at 2 AM
 
